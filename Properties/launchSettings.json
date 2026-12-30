@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "TaskandProjectTracker": {
+      "commandName": "Project"
+    },
+    "Container (Dockerfile)": {
+      "commandName": "Docker"
+    }
+  }
+}
