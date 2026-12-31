@@ -1,10 +1,7 @@
-﻿using System;
-using System.Collections.Generic;
-using System.Text;
+﻿namespace TaskTracker.Models;
 
-namespace TaskandProjectTracker.Models
-{
-    internal class Enums
-    {
-    }
-}
+public enum Priority { Low = 1, Medium = 2, High = 3 }
+
+public enum WorkStatus { ToDo = 1, InProgress = 2, Done = 3 }
+
+
