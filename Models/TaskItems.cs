@@ -1,7 +1,7 @@
 using System.Text.Json.Serialization;
 using TaskandProjectTracker.Models;
 
-namespace TaskTracker.Models;
+namespace TaskandProjectTracker.Models;
 
 // Abstract base class. The attributes let JSON reload the correct subclass.
 [JsonDerivedType(typeof(BugTask), "bug")]
@@ -41,3 +41,4 @@ public abstract class TaskItems
     public virtual string GetSummary() =>
         $"#{Id} {Title} | due {DueDate:yyyy-MM-dd} | {Priority} | {Status} | {Assignee}";
 }
+
