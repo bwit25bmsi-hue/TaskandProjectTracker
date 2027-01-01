@@ -1,10 +1,12 @@
-﻿using System;
-using System.Collections.Generic;
-using System.Text;
+﻿using TaskandProjectTracker.Models;
 
-namespace TaskandProjectTracker.Models
+namespace TaskandProjectTracker.Models;
+
+public class FeatureTask : TaskItems
 {
-    internal class FeatureTask
-    {
-    }
+    public FeatureTask(int id, string title, DateTime dueDate, Priority priority,
+                       string assignee, WorkStatus status = WorkStatus.ToDo)
+        : base(id, title, dueDate, priority, assignee, status) { }
+
+    public override string GetSummary() => "[Feature] " + base.GetSummary();
 }
